@@ -1,7 +1,8 @@
-node_modules/
-dist/
-.env
-*.db
-*.db-*
-test-results/
-playwright-report/
+# Logs and local tooling
+npm-debug.log*
+*.log
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
